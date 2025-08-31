@@ -1,4 +1,4 @@
-![detectADAM pipeline](https://raw.githubusercontent.com/CelineBos/detectADAM/main/figures/detectADAM.png)
+![detectADAM pipeline](https://raw.githubusercontent.com/CelineBos/detectADAM/main/figures/detectADAM_logo.png)
 
 
 # **Synopsis**
